@@ -4,6 +4,7 @@ We have plenty of features and are very open to contributions!
 # End User Features:
 * Defining UI in JSON including Scenes
 * Defining Devices in JOSN to map button behavior globally 
+* Defining UI in JSON that allows control and view of MQTT devices 
 * Interacting with Home assist devices (Basic light control)
 
 # Development Features:
